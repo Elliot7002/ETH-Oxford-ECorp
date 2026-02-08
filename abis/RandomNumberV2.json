@@ -1,0 +1,13 @@
+[
+  {
+    "inputs": [],
+    "name": "getRandomNumber",
+    "outputs": [
+      { "internalType": "uint256", "name": "randomNumber", "type": "uint256" },
+      { "internalType": "bool", "name": "isSecure", "type": "bool" },
+      { "internalType": "uint256", "name": "timestamp", "type": "uint256" }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  }
+]
